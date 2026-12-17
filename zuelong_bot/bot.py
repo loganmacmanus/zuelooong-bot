@@ -142,7 +142,7 @@ class Bot(threading.Thread):
                 continue
             if not (Tracker.at_start(cells) and occupied == 1):
                 self._emit(status="Game already running",
-                           detail="I'll take over at the start of the next game.")
+                           detail="The bot takes over at the start of the next game.")
                 self._sleep(0.1)
                 continue
             self._play_game(hwnd, rect, board)
